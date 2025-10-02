@@ -1,5 +1,8 @@
+import './ejemplos/colecciones'
+import './ejemplos/valoresLiterales'
 import './style.css'
-import './ejemplos/variables'
+//import './ejemplos/variables'
+
 
 
 document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
