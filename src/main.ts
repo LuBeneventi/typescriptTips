@@ -1,7 +1,8 @@
-import './ejemplos/colecciones'
-import './ejemplos/valoresLiterales'
+//import './ejemplos/colecciones'
+//import './ejemplos/valoresLiterales'
 import './style.css'
 //import './ejemplos/variables'
+import './ejemplos/desestructuracion'
 
 
 
